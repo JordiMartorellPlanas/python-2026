@@ -95,11 +95,38 @@ def comptar_vocals(text):
     print(f"Hi han {vocals} vocals")
 comptar_vocals("Hola hem dic Jordi i tinc 19 anys")
 
-"""
+
 # Exercici 9: Retorn múltiple (mínim i màxim)
 # Crea una funció minim_i_maxim(numeros) que rebi una llista de números i retorni tant el valor
 # mínim com el valor màxim alhora. Desempaqueta el resultat en dues variables.
+nombres = [1,3,2,9,6,4,2]
 
+def minim_i_maxim(numeros):
+    minim = numeros[0]
+    maxim = numeros[0]
+    for num in numeros:
+        if(num <= minim):
+            minim = num
+        elif(num >= maxim):
+            maxim = num
+    llista = [maxim, minim]
+    return llista
+print(f"El maxim es {minim_i_maxim(nombres)[0]} ")
+print(f"El minim es {minim_i_maxim(nombres)[1]} ")
+
+"""
 # Exercici 10: Palíndrom
 # Crea una funció es_palindrom(text) que retorni True si una paraula es llegeix igual d'esquerra a dreta
 # que de dreta a esquerra (ignorant majúscules i minúscules), i False en cas contrari.
+paraula = "alola"
+
+def es_palindrom(text):
+    text_girat = text[::-1]
+    if(text == text_girat):
+        valor = True
+    else:
+        valor = False
+    return valor
+print(f"El valor es {es_palindrom(paraula)}")
+
+    
