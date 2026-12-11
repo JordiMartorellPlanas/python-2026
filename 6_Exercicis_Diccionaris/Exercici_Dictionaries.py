@@ -1,13 +1,13 @@
 ###
 # EXERCICIS (diccionaris)
 ###
-
+"""
 # Exercici 1: Crear un diccionari
 # Crea un diccionari anomenat estudiant amb les claus "nom", "edat" i "assignatures"
 # (aquesta última, una llista amb tres assignatures). Imprimeix-lo.
 estudiant = {"nom" : "Jordi", "edat" : 19, "assignatures" : ["calcul", "algebra", "circuits"]}
 print(f"{estudiant}")
-"""
+
 # Exercici 2: Accedir i modificar
 # Imprimeix la segona assignatura de l'estudiant i canvia'n l'edat a un valor nou.
 print(estudiant["assignatures"][1])
@@ -31,5 +31,14 @@ for clau, valor in estudiant.items():
 """
 # Exercici 6: Comptar paraules
 # Donada la llista de paraules:
-# paraules = ["sol", "lluna", "sol", "estrella", "lluna", "sol"]
+paraules = ["sol", "lluna", "sol", "estrella", "lluna", "sol"]
 # Crea un diccionari que indiqui quantes vegades apareix cada paraula.
+sol = paraules.count("sol")
+lluna = paraules.count("lluna")
+estrella = paraules.count("estrella")
+diccionari = {
+    "sol": sol,
+    "lluna": lluna,
+    "estrella": estrella
+}
+print(f"{diccionari}")
