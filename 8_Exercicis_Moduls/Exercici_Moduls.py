@@ -3,7 +3,10 @@
 # Resol cada exercici en aquest fitxer amb els mòduls auxiliars facilitats.
 # Executa des de l'arrel: python 08_moduls/01_moduls_exercicis.py
 ###
-
+import conversions as conv
+import sensors as sens
+import math as matematiques
+"""
 # Exercici 1 - Bàsic. Magnitud d'una mesura
 # Importa math amb l'àlies matematiques. Calcula el mòdul d'un vector de
 # components x i y amb sqrt(x * x + y * y).
@@ -11,8 +14,10 @@
 # Cas límit: x = 0.0, y = 0.0 ha de donar 0.0.
 x = 3.0
 y = 4.0
+modul = matematiques.sqrt(x*x+y*y)
+print(f"El modul es {modul}")
 # TODO: escriu les importacions i els càlculs.
-
+"""
 # Exercici 2 - Bàsic. Conversions reutilitzables
 # Importa conversions amb l'àlies conv i utilitza les seves funcions.
 # Converteix cada temperatura a kelvins i cada tensió a volts.
@@ -21,6 +26,10 @@ y = 4.0
 # Amb una llista buida, el resultat corresponent ha de ser [].
 temperatures = [-10.0, 0.0, 25.0]
 tensions_mv = [0, 3300, 5000]
+for temp in temperatures:
+    print(f"Temperatura: {conv.celsius_a_kelvin(temp)}")
+for tens in tensions_mv:
+    print(f"Voltatge: {conv.milivolts_a_volts(tens)}")
 # TODO: obtén i mostra dues llistes amb les conversions.
 
 # Exercici 3 - Intermedi. Resum d'una xarxa de sensors
